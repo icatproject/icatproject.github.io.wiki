@@ -1,0 +1,3 @@
+List of themes looked at: https://www.easeout.co/blog/2021-03-02-50-free-gatsby-themes-templates-2021/
+
+These themes are mainly business/ documentation/ portfolio type of themes and one could not be found that would allow to port the site over to it easily. The Gatsby Starter Theme (number 17) seemed suitable but it was not chosen as its documentation and code comments seem to be in another language and not in English.
